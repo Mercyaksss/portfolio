@@ -1,0 +1,40 @@
+:root{
+  --bg-primary: #000000;
+  --text-primary: #ffffff;
+  --text-muted: #ffffff80;
+  --accent: #b4121a;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body{
+  overflow-x: hidden;
+}
+
+body{
+  font-family: var(--font-dm-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+ul,
+li,
+a{
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: 18px;
+  list-style: none;
+}
+
+p{
+  color: var(--text-muted);
+}
+
+.container{
+  padding: 5px clamp(10px, 3vw, 50px);
+}
