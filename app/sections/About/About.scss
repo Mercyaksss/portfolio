@@ -1,0 +1,85 @@
+.about{
+    position: relative;
+    min-height: 100vh;
+    padding: 100px 0;
+    overflow: hidden;
+
+    // Soft red glow behind the model so it doesn't sit on flat black
+    &::before{
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 25%;
+        width: 600px;
+        height: 600px;
+        transform: translate(-50%, -50%);
+        background: radial-gradient(circle, rgba(180, 18, 26, 0.18), transparent 70%);
+        pointer-events: none;
+        z-index: 0;
+    }
+
+    .about-content{
+        position: relative;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+        min-height: 70vh;
+
+        .about-model{
+            flex: 1;
+            height: 600px;
+            min-width: 0;
+        }
+
+        .about-text{
+            flex: 1;
+            max-width: 480px;
+
+         
+
+            h2{
+                font-family: var(--font-bebas-neue);
+                font-size: clamp(40px, 6vw, 64px);
+                margin: 10px 0 20px;
+            }
+
+            .description{
+                color: var(--text-muted);
+                line-height: 1.7;
+                text-align: justify;
+            }
+        }
+    }
+}
+
+@media(max-width: 1000px){
+    .about{
+        // margin-top: clamp( 50px, 3vw, 200px);
+        padding: 60px 0;
+
+        &::before{
+            left: 50%;
+        }
+
+        .about-content{
+            flex-direction: column;
+            gap: 20px;
+
+            .about-model{
+                width: 100%;
+                height: 400px;
+            }
+
+            .about-text{
+                max-width: 100%;
+                text-align: center;
+
+                .description{
+                    text-align: justify;
+                }
+            }
+        }
+    }
+}

@@ -22,6 +22,18 @@ body{
   color: var(--text-primary);
 }
 
+h1,
+h2,
+h3,
+h4{
+  font-family: var(--font-bebas-neue);
+}
+
+span{
+  font-family: var(--font-mrs-saint-delafield);
+
+}
+
 ul,
 li,
 a{
@@ -38,3 +50,17 @@ p{
 .container{
   padding: 5px clamp(10px, 3vw, 50px);
 }
+
+.container-inner{
+  padding: 5px clamp(10px, 10vw, 150px);
+}
+
+   .role{
+      text-transform: uppercase;
+      color: var(--accent);
+      text-decoration: underline;
+      text-decoration-color: rgb(53, 52, 52);
+      text-underline-offset: 3px;
+      font-size: 14px;
+      letter-spacing: 2px;
+  }
